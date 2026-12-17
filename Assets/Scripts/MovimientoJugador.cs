@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEditor.Animations;  //Para que funcione AnimatorVontroller
 
 public class MovimientoJugador : MonoBehaviour
 {
@@ -45,10 +44,7 @@ public class MovimientoJugador : MonoBehaviour
         direccion = -1;
         transform.position += new Vector3(-velocidad * Time.deltaTime, 0, 0);
         }
-
-       
-
-        
+             
         animator.SetBool("caminando", caminando);
         transform.localScale = new Vector3(direccion, 1, 1);
     }

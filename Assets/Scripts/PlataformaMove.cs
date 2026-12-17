@@ -14,17 +14,6 @@ public class PlataformaMove : MonoBehaviour
     void Move(){
         transform.position = new Vector3 (minPlatX + amplitud * Mathf.Cos( frecuencia * Time.time), transform.position.y, 0);
     }
-
-    /*void DecidirDireccion(){
-        if (transform.position.x >= minPlatX){
-            int direccion = 1;
-            transform.position += new Vector3(velocidad * Time.deltaTime, 0, 0);
-        }
-
-        if (transform.position.x >= maxPlatX){
-            int direccion = -1;
-            transform.position += new Vector3(velocidad * Time.deltaTime, 0, 0);
-        } 
-        
-    }*/
+    
+    //Plataforma con foce, 6 sigue en la plat cuando se mueve
 }
